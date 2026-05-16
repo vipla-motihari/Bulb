@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lightining_bulb</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+
+    }
+    body{
+      background-color: black;
+      width: 100vw;
+      height: 100vh;
+      display: grid;
+      place-content: center;
+    }
+    div{
+      background-color: aqua;
+      width: 350px;
+      text-align: center;
+      
+    }
+    img{
+      width: 100%;
+    }
+    button{
+      width: 80%;
+      height: 30px;
+      font-size: 20px;
+      font-weight: 700;
+      align-items: center;
+      font-family: 'poppins';
+      margin: 5px auto;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <img src="off.jpeg" alt="Bulb" id="bulb">
+    <br>
+    <button onclick="change()" id="btn">Turn on</button>
+  </div>
+   <script>
+     let bulb = document.getElementById('bulb');
+     let btn =  document.getElementById('btn');
+     let light = false;
+     function change(){
+      if(light == false){
+        bulb.setAttribute("src","on.jpeg");
+        light = true;
+        btn.innerHTML = "Turn off"
+      }else{
+        bulb.setAttribute("src", "off.jpeg");
+        light = false;
+        btn.innerHTML = "Turn on"
+      }
+    }
+   </script>
+</body>
+</html>
